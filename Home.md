@@ -32,3 +32,4 @@ En las estructuras de control, se utilizaron diferentes juegos de nombres de per
 ## Ciclos
 Al igual que en las estructuras de control se han usado diferentes nombres de personajes de Pokémon para definir los ciclos:
 
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/2c206eaf-afb5-4422-a1e2-3e368875bfa3" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/WHILE)
