@@ -21,5 +21,5 @@
 * Pika  (case): Utilizado dentro de un bloque Venusaur para definir casos específicos.
 * Chispa(default): Utilizado dentro de un bloque pikachu para definir el caso predeterminado.
 
-![3](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PRUE)(https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/9c861d6d-c069-4056-abc2-e7aa112dd8f1)(https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PRUE)
+![3](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/9c861d6d-c069-4056-abc2-e7aa112dd8f1)(https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PRUE)
 
