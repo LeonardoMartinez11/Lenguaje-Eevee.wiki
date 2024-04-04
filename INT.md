@@ -4,3 +4,18 @@ Es un tipo de dato numérico que representa un número entero, es decir, un núm
 
 De nuestra parte utilizamos el tipo de elemento de los Pokémon para la definición de las variables, en este caso fue el de Roca ya que representa la robustez y la solidez de los número enteros, ya que como se hace mención anteriormente no cuenta con el fraccionamiento.
 
+Ejemplo:
+
+Roca x = 10; //primero definimos el tipo entero, continuando con el nombre y su valor
+
+Roca y = 20;
+
+Slow (x < y) {
+
+    Gruñido("x es menor que y");
+
+} king {
+
+    Gruñido("x no es menor que y");
+}
+
