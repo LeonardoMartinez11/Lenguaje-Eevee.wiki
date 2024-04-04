@@ -19,7 +19,8 @@ Para la mayoría de palabras reservadas que usaremos en nuestro lenguaje en cuan
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/613c66f7-5e8d-4663-9384-fcd2079753ea" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/BOOLEAN)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/8700493b-e9c3-4495-a1dd-f9a8893feae5" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ARRAY)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/00a6131c-6808-4b57-bcb8-cb72cfa16e42" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ENUM)
-[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/247ddf94-5e82-4212-9699-7a2b6f32e644" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/OBJECT)
+[<img src="(https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/b46aab28-c033-4807-bbe2-212fbd202ea7" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/OBJECT)
+
 
 ## Estructuras de control
 En las estructuras de control, se utilizaron diferentes juegos de nombres de personajes en Pokémon con algunos de sus ataques o bien, conjugaciones mediante los nombres de estos para hacer más dinámica la utilización de nuestro lenguaje: 
