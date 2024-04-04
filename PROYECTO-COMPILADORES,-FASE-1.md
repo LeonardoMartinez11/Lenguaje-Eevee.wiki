@@ -5,7 +5,7 @@
 * Algunos caracteres especiales como +, -, *, /, =, :, (, ), {, }, [, ], etc.
 
 ## Declaración de variables
-Para la mayoría de palabras reservadas que usaremos en nuestro lenguaje en cuanto a la declaración de variables respecta, optamos por utilizar los tipos de elementos que se encuentran presentes en Pokemón, como por ejemplo:
+Para la mayoría de palabras reservadas que usaremos en nuestro lenguaje en cuanto a la declaración de variables respecta, optamos por utilizar los tipos de Pokémon, como por ejemplo:
 
 * Entero (Int): Roca (representa la robustez y la solidez de los números enteros).
 * Decimal (Float): Agua ( un objeto flota en el agua, como los números decimales flotan entre los enteros).
