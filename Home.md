@@ -6,7 +6,7 @@
 
 # PALABRAS CLAVE
 
-A continuación podremos visualizar una de las partes más importantes en un lenguaje de programación, las cuales son las palabras reservadas o clave de Eevee, las cuales cuenta con un significado específico y nos ayudan en la definición de la estructura 
+A continuación podremos visualizar una de las partes más importantes en un lenguaje de programación, las cuales son las palabras reservadas o clave de Eevee, las cuales cuenta con un significado específico y nos ayudan en la definición de la estructura, además que nos complementan las directrices para nuestros compilador, por lo que luego ejecutará correctamente el código.
 
 ## Declaración de variables
 
