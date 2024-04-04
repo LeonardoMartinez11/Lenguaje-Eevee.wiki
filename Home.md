@@ -1,5 +1,4 @@
 # Lenguaje de programación Eevee
-[PRUE](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PRUE)
 ## Alfabeto
 * Letras del alfabeto español (a-z, A-Z)    [a-zA-Z]
 * Números (0-9)   [-|+]?[0-9]
@@ -21,4 +20,6 @@
 * Pikachu (switch): Utilizado para realizar una selección múltiple entre un conjunto de valores. 
 * Pika  (case): Utilizado dentro de un bloque Venusaur para definir casos específicos.
 * Chispa(default): Utilizado dentro de un bloque pikachu para definir el caso predeterminado.
+
+![3](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/9c861d6d-c069-4056-abc2-e7aa112dd8f1)[PRUE](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PRUE)
 
