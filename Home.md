@@ -25,4 +25,5 @@ Para la mayoría de palabras reservadas que usaremos en nuestro lenguaje en cuan
 
 ## Estructuras de control
 En las estructuras de control, se utilizaron diferentes juegos de nombres de personajes en Pokémon con algunos de sus ataques o bien, conjugaciones mediante los nombres de estos para hacer más dinámica la utilización de nuestro lenguaje: 
+
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/a30668b2-6f50-4fca-a23e-e3067d53ac7e" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/IF%E2%80%90ELSE%E2%80%90ELSE-IF)
