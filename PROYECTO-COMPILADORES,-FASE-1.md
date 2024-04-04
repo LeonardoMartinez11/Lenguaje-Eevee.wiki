@@ -25,3 +25,4 @@ Para la mayoría de palabras reservadas que usaremos en nuestro lenguaje en cuan
 
 ![3](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/9c861d6d-c069-4056-abc2-e7aa112dd8f1|https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PRUE)
 
+[<img src="https://images.wikidexcdn.net/mwuploads/wikidex/thumb/e/ea/latest/20220618194119/Charmander_%28Pok%C3%A9mon_GO_TCG%29.png/640px-Charmander_%28Pok%C3%A9mon_GO_TCG%29.png" alt="Charmander" width="200">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PRUE)
