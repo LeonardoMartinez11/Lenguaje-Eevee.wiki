@@ -18,6 +18,7 @@ Para la mayoría de palabras reservadas que usaremos en nuestro lenguaje en cuan
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/013e6c5b-01de-489b-99e9-8408b99a0b1d" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/CHAR)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/613c66f7-5e8d-4663-9384-fcd2079753ea" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/BOOLEAN)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/8700493b-e9c3-4495-a1dd-f9a8893feae5" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ARRAY)
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/00a6131c-6808-4b57-bcb8-cb72cfa16e42" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ENUM)
 
 En las estructuras de control, se utilizaron diferentes juegos de nombres de personajes en Pokémon con algunos de sus ataques o bien, conjugaciones mediante los nombres de estos para hacer más dinámica la utilización de nuestro lenguaje: 
 
