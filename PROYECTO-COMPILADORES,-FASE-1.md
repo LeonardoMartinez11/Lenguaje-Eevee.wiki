@@ -5,12 +5,14 @@
 * Algunos caracteres especiales como +, -, *, /, =, :, (, ), {, }, [, ], etc.
 
 ## Declaración de variables
+Para la mayoría de palabras reservadas que usaremos en nuestro lenguaje en cuanto a la declaración de variables respecta, optamos por utilizar los tipos de elementos que se encuentran presentes en Pokemón, como por ejemplo:
+
 * Entero (Int): Roca (representa la robustez y la solidez de los números enteros).
 * Decimal (Float): Agua ( un objeto flota en el agua, como los números decimales flotan entre los enteros).
 * Cadena de caracteres (String): Acero (puede transformarse en cualquier otro Pokémon, similar a cómo una cadena puede contener cualquier combinación de caracteres).
 * Carácter (Char): Fuego(un único y distintivo Pokémon, similar a un solo carácter).
-* Booleano (Boolean): BIcho(representa un valor lógico verdadero o falso, dependiendo de si está en una batalla o no).
-* Arreglos (Array): Onix(puede evolucionar a diferentes formas, similar a cómo un array puede contener diferentes elementos del mismo tipo).
+* Booleano (Boolean): Bicho(representa un valor lógico verdadero o falso, dependiendo de si está en una batalla o no).
+* Arreglos (Array): Onix(puede evolucionar a diferentes formas, similar a cómo un array puede contener diferentes elementos del mismo tipo contenido dentro de su "cuerpo").
 * Enumeraciones (Enum): Combee(representan un conjunto fijo de opciones para elegir al inicio del juego).
 * Objetos (Objects): Alakazam (un Pokémon con una inteligencia excepcional y habilidades psíquicas, que puede representar la complejidad y la capacidad de los objetos en la programación orientada a objetos).
 
