@@ -12,7 +12,7 @@ A continuación podremos visualizar una de las partes más importantes en un len
 
 Para la mayoría de palabras reservadas que usaremos en nuestro lenguaje en cuanto a la declaración de variables respecta, optamos por utilizar los tipos de Pokémon, y como estás se encuentran relacionadas con la definición, como por ejemplo:
 
-
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/9de16136-2097-467e-babe-dacbfae8ae32" alt="Descripción de la imagen" width="200">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/INT)
 
 ## Estructuras de control
 
