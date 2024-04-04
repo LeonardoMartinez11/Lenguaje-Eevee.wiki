@@ -4,6 +4,10 @@
 * Números (0-9)   [-|+]?[0-9]
 * Algunos caracteres especiales como +, -, *, /, =, :, (, ), {, }, [, ], etc.
 
+# PALABRAS CLAVE
+
+A continuación podremos visualizar una de las partes más importantes en un lenguaje de programación, las cuales son las palabras reservadas o clave de Eevee, las cuales cuenta con un significado específico y nos ayudan en la definición de la estructura 
+
 ## Declaración de variables
 
 Para la mayoría de palabras reservadas que usaremos en nuestro lenguaje en cuanto a la declaración de variables respecta, optamos por utilizar los tipos de Pokémon, y como estás se encuentran relacionadas con la definición, como por ejemplo:
