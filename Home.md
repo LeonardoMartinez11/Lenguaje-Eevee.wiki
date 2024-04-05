@@ -50,4 +50,5 @@ Al igual que en las estructuras de control se han usado diferentes nombres de pe
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/00713834-bd83-46dc-9450-7e8df952541b" alt="" width="200">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PRINTLN)
 
 ## Otras palabras clave
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/ef448c00-e0be-4f66-8bde-072024d74380" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/CLASS)
 
