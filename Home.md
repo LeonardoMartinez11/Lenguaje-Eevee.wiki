@@ -77,8 +77,8 @@ Esta sección hace referencia a otras palabras clave que pueden estar presentes 
 `movimiento funcionLocal() {`
     `roca contador_local = 0; // Variable local`
     
-    `contador_local++;`
-    `grunido("Contador local incrementado a: ", contador_local);`
+    contador_local++;
+    grunido("Contador local incrementado a: ", contador_local);
 `}`
 
 `funcionLocal(); // Llamada a la función`
@@ -95,10 +95,10 @@ Esta sección hace referencia a otras palabras clave que pueden estar presentes 
 * **Alcance de Parámetro:** En las funciones, los parámetros tienen un alcance local y solo son accesibles dentro de la función en la que se declararon. Funcionan como variables locales dentro de la función.
 
 `movimiento funcionBloque() {`
-    `{`
-        `roca variable_bloque = 10; // Variable de bloque`
-        `grunido("Variable de bloque dentro del primer bloque: ", variable_bloque);`
-    `}`
+    {
+        roca variable_bloque = 10; // Variable de bloque`
+        grunido("Variable de bloque dentro del primer bloque: ", variable_bloque);
+    }
 
     `{`
         `roca variable_bloque = 20; // Variable de bloque con el mismo nombre en otro bloque`
