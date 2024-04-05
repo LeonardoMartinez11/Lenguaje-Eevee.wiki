@@ -59,3 +59,52 @@ Esta sección hace referencia a otras palabras clave que pueden estar presentes 
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/7d31afaf-a035-4e58-b317-1cca7f1bf1b1" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/RETURN)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/76292df1-992d-4c52-bc12-15971a77d91d" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/TRUE)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/b6b6f4c4-f8bc-49f2-bfea-983069e97c26" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/FALSE)
+
+## Alcance de variables 
+*** Alcance Global:** Las variables globales son aquellas que se declaran fuera de cualquier función o bloque de código y están disponibles para todo el programa. Tienen un alcance global y pueden ser accedidas desde cualquier parte del programa.
+
+Roca contador_global = 0; // Variable global
+
+Movimiento incrementarContadorGlobal() {
+    contador_global++;
+    Grunido("Contador global incrementado a: ", contador_global);
+}
+
+incrementarContadorGlobal(); // Llamada a la función
+
+
+* **Alcance Local:** Las variables locales son aquellas que se declaran dentro de una función o bloque de código específico y solo son accesibles dentro de ese ámbito en particular. Tienen un alcance local y no pueden ser accedidas desde fuera de la función o bloque en el que se declararon.
+
+Movimiento funcionLocal() {
+    Roca contador_local = 0; // Variable local
+    
+    contador_local++;
+    Grunido("Contador local incrementado a: ", contador_local);
+}
+
+funcionLocal(); // Llamada a la función
+
+
+* **Alcance de Bloque:** como C o C++, las variables pueden tener un alcance de bloque, lo que significa que solo son accesibles dentro del bloque de código en el que se declararon. Esto permite una mayor encapsulación y previene la contaminación del espacio de nombres.
+
+Movimiento funcionParametro(Roca valor) {
+    Grunido("El valor del parámetro es: ", valor);
+}
+
+funcionParametro(42); // Llamada a la función con un argumento
+
+* **Alcance de Parámetro:** En las funciones, los parámetros tienen un alcance local y solo son accesibles dentro de la función en la que se declararon. Funcionan como variables locales dentro de la función.
+
+Movimiento funcionBloque() {
+    {
+        Roca variable_bloque = 10; // Variable de bloque
+        Grunido("Variable de bloque dentro del primer bloque: ", variable_bloque);
+    }
+
+    {
+        Roca variable_bloque = 20; // Variable de bloque con el mismo nombre en otro bloque
+        Grunido("Variable de bloque dentro del segundo bloque: ", variable_bloque);
+    }
+}
+
+funcionBloque(); // Llamada a la función
