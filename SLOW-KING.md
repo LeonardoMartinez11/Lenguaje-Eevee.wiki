@@ -1,3 +1,5 @@
+# SLOW KING -> (IF-ELSE)
+
 Tambien conocido como la estructura de control condicional multiple, es una construcción utilizada en la programación para tomar decisiones basadas en múltiples condiciones.
 
 La funcion esencial de esta estructura es evaluar 2 condiciones o multiples condiciones secuencialmente y ejecutar diferentes bloques de codigo segun el resultado de la evaluacion.
