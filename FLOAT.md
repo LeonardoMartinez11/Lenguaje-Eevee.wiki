@@ -6,17 +6,17 @@ En este caso seleccionamos el tipo de agua, ya que los números decimales pueden
 
 Ejemplo:
 
-agua numero1 = 10.5; 
+     agua numero1 = 10.5; 
 
-agua numero2 = 2.36;
+     agua numero2 = 2.36;
 
-agua suma = numero1 + numero2;
+     agua suma = numero1 + numero2;
 
-agua resta = numero1 - numero2;
+     agua resta = numero1 - numero2;
 
-grunido("La suma de los números es: ") + suma;
+     grunido("La suma de los números es: ") + suma;
 
-grunido("La resta de los números es: ") + resta;
+     grunido("La resta de los números es: ") + resta;
 
-contraataque 0;
+     contraataque 0;
 
