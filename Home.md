@@ -5,7 +5,6 @@
 * Algunos caracteres especiales como +, -, *, /, =, :, (, ), {, }, [, ], etc.
 
 # PALABRAS CLAVE
-
 A continuación podremos visualizar una de las partes más importantes en un lenguaje de programación, las cuales son las palabras reservadas o clave de Eevee, las cuales cuenta con un significado específico y nos ayudan en la definición de la estructura, además que nos complementan las directrices para nuestros compilador, por lo que luego ejecutará correctamente el código.
 
 ## Declaración de variables
@@ -63,48 +62,48 @@ Esta sección hace referencia a otras palabras clave que pueden estar presentes 
 ## Alcance de variables 
 *** Alcance Global:** Las variables globales son aquellas que se declaran fuera de cualquier función o bloque de código y están disponibles para todo el programa. Tienen un alcance global y pueden ser accedidas desde cualquier parte del programa.
 
-roca contador_global = 0; // Variable global
+`roca contador_global = 0; // Variable global`
 
-movimiento incrementarContadorGlobal() {
-    contador_global++;
-    grunido("Contador global incrementado a: ", contador_global);
-}
+`movimiento incrementarContadorGlobal() {`
+    `contador_global++;`
+    `grunido("Contador global incrementado a: ", contador_global);`
+`}`
 
-incrementarContadorGlobal(); // Llamada a la función
+`incrementarContadorGlobal(); // Llamada a la función`
 
 
 * **Alcance Local:** Las variables locales son aquellas que se declaran dentro de una función o bloque de código específico y solo son accesibles dentro de ese ámbito en particular. Tienen un alcance local y no pueden ser accedidas desde fuera de la función o bloque en el que se declararon.
 
-movimiento funcionLocal() {
-    roca contador_local = 0; // Variable local
+`movimiento funcionLocal() {`
+    `roca contador_local = 0; // Variable local`
     
-    contador_local++;
-    grunido("Contador local incrementado a: ", contador_local);
-}
+    `contador_local++;`
+    `grunido("Contador local incrementado a: ", contador_local);`
+`}`
 
-funcionLocal(); // Llamada a la función
+`funcionLocal(); // Llamada a la función`
 
 
 * **Alcance de Bloque:** como C o C++, las variables pueden tener un alcance de bloque, lo que significa que solo son accesibles dentro del bloque de código en el que se declararon. Esto permite una mayor encapsulación y previene la contaminación del espacio de nombres.
 
-movimiento funcionParametro(Roca valor) {
-    grunido("El valor del parámetro es: ", valor);
-}
+`movimiento funcionParametro(Roca valor) {`
+    `grunido("El valor del parámetro es: ", valor);`
+`}`
 
-funcionParametro(42); // Llamada a la función con un argumento
+`funcionParametro(42); // Llamada a la función con un argumento`
 
 * **Alcance de Parámetro:** En las funciones, los parámetros tienen un alcance local y solo son accesibles dentro de la función en la que se declararon. Funcionan como variables locales dentro de la función.
 
-movimiento funcionBloque() {
-    {
-        roca variable_bloque = 10; // Variable de bloque
-        grunido("Variable de bloque dentro del primer bloque: ", variable_bloque);
-    }
+`movimiento funcionBloque() {`
+    `{`
+        `roca variable_bloque = 10; // Variable de bloque`
+        `grunido("Variable de bloque dentro del primer bloque: ", variable_bloque);`
+    `}`
 
-    {
-        roca variable_bloque = 20; // Variable de bloque con el mismo nombre en otro bloque
-        grunido("Variable de bloque dentro del segundo bloque: ", variable_bloque);
-    }
-}
+    `{`
+        `roca variable_bloque = 20; // Variable de bloque con el mismo nombre en otro bloque`
+        `grunido("Variable de bloque dentro del segundo bloque: ", variable_bloque);`
+    `}`
+`}`
 
-funcionBloque(); // Llamada a la función
+`funcionBloque(); // Llamada a la función`
