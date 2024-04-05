@@ -47,7 +47,6 @@ Al igual que en las estructuras de control se han usado diferentes nombres de pe
 ## Impresión de información
 
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/8b64f2f9-2621-4461-9aeb-697ce2724d14" alt="" width="200">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PRINT)
-
-
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/00713834-bd83-46dc-9450-7e8df952541b" alt="" width="200">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PRINTLN)
 
 
