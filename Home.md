@@ -11,8 +11,7 @@ A continuación podremos visualizar una de las partes más importantes en un len
 
 Para la mayoría de palabras reservadas que usaremos en nuestro lenguaje en cuanto a la declaración de variables respecta, optamos por utilizar los tipos de Pokémon, y como estás se encuentran relacionadas con la definición, como por ejemplo:
 
-[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/d730ef45-784e-4f8e-ab6f-d835cd5c5551" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ROCA (INT)
-)
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/d730ef45-784e-4f8e-ab6f-d835cd5c5551" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ROCA-INT)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/fca6e395-05fd-4210-92ed-56b4bb8ae368" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/FLOAT)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/c7eb41f5-d5c7-4ebc-bbfe-f7789086a588" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/STRING)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/013e6c5b-01de-489b-99e9-8408b99a0b1d" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/CHAR)
