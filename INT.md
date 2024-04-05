@@ -6,16 +6,16 @@ De nuestra parte utilizamos el tipo de elemento de los Pokémon para la definici
 
 Ejemplo:
 
-Roca x = 10; //primero definimos el tipo entero, continuando con el nombre y su valor
+roca x = 10; //primero definimos el tipo entero, continuando con el nombre y su valor
 
-Roca y = 20;
+roca y = 20;
 
-Slow (x < y) {
+slow (x < y) {
 
-    Grunido("x es menor que y");
+    grunido("x es menor que y");
 
 } king {
 
-    Grunido("x no es menor que y");
+    grunido("x no es menor que y");
 }
 
