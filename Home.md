@@ -39,4 +39,5 @@ Al igual que en las estructuras de control se han usado diferentes nombres de pe
 ## Modificadores de Acceso
 
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/7560a045-f817-456d-9564-93edf7701af5" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PUBLIC)
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/74bb8bc4-9d76-414b-a469-59b93180a37f" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PRIVATE)
 
