@@ -46,6 +46,7 @@ Los modificadores de acceso son palabras clave utilizadas en la programación pa
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/439a3991-27e8-4bab-8486-8abf3f6c9978" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/VOID)
 
 ## Impresión de información
+Dentro de todo lenguaje de programación podemos encontrar ciertas palabras reservadas que cumplen la función de imprimir/mostrar textos, generalmente mostrados en consola. En este caso se han selecciona movimientos de ataque que puedan representarlos:
 
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/8b64f2f9-2621-4461-9aeb-697ce2724d14" alt="" width="200">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PRINT)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/00713834-bd83-46dc-9450-7e8df952541b" alt="" width="200">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PRINTLN)
