@@ -14,20 +14,20 @@ Si fuera necesario evaluar mas condiciones se procede a utilizar "SLOW KING" y e
 
 Ejemplo 1:
 
-     ROCA numero=10;
-     SLOW (numero=8){
-              MORDISCO << "El numero es mayor a 8"<<;
-          } KING {
-               MORDISCO << "El numero es menor a 8"<<;
+     roca numero=10;
+     slow (numero=8){
+               mordisco << "El numero es mayor a 8"<<;
+          } king {
+               mordisco << "El numero es menor a 8"<<;
           }
 
 Ejemplo 2:
 
-     ROCA numero = 15;
-     SLOW (numero<10){
-               MORDISCO << "El numero es menor a 10" <<;
-           } SLOW KING (numero>10){
-               MORDISCO << "El numero es mayor a 10" <<;
-           } KING {
-               MORDISCO << "El numero es: ", numero <<
+     roca numero = 15;
+     slow (numero<10){
+               mordisco << "El numero es menor a 10" <<;
+           } slow king (numero>10){
+               mordisco << "El numero es mayor a 10" <<;
+           } king {
+               mordisco << "El numero es: ", numero <<
            }
