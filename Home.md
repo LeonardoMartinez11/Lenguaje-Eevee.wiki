@@ -104,6 +104,6 @@ Esta sección hace referencia a otras palabras clave que pueden estar presentes 
         roca variable_bloque = 20; // Variable de bloque con el mismo nombre en otro bloque
         grunido("Variable de bloque dentro del segundo bloque: ", variable_bloque);
     }
-}
+`}`
 
 `funcionBloque(); // Llamada a la función`
