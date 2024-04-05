@@ -1,1 +1,20 @@
-Jose se encarga
+TIPO DE VARIABLE CARACTER (FUEGO) -> CHAR
+
+Es un tipo de datos fundamental que se utiliza para representar caracteres individuales. 
+
+La palabra "char" proviene de "carácter", aunque es comúnmente utilizado para representar letras, también puede representar cualquier carácter ASCII, como números, signos de puntuación y caracteres especiales.
+
+Es fundamental para el manejo de caracteres individuales y cadenas de caracteres en muchos lenguajes de programación, y su uso es esencial en una amplia gama de aplicaciones, desde el procesamiento de texto hasta la manipulación de datos binarios.
+
+Elegimos el tipo fuego para el char debido a que este es un elemento fundamental, al igual que el char es un tipo de dato relevante, al igual que sus características únicas como los personajes de tipo fuego.
+
+Ejemplo:
+
+    fuego consonante = "B";
+    fuego vocal = "A";
+
+    grunido("La primera consonante del abecedario es:", consonante);
+    grunido("La primera vocal del abecedario es:", vocal);
+
+    contraataque 0;
+
