@@ -63,11 +63,11 @@ Esta sección hace referencia a otras palabras clave que pueden estar presentes 
 ## Alcance de variables 
 *** Alcance Global:** Las variables globales son aquellas que se declaran fuera de cualquier función o bloque de código y están disponibles para todo el programa. Tienen un alcance global y pueden ser accedidas desde cualquier parte del programa.
 
-Roca contador_global = 0; // Variable global
+roca contador_global = 0; // Variable global
 
-Movimiento incrementarContadorGlobal() {
+movimiento incrementarContadorGlobal() {
     contador_global++;
-    Grunido("Contador global incrementado a: ", contador_global);
+    grunido("Contador global incrementado a: ", contador_global);
 }
 
 incrementarContadorGlobal(); // Llamada a la función
@@ -75,11 +75,11 @@ incrementarContadorGlobal(); // Llamada a la función
 
 * **Alcance Local:** Las variables locales son aquellas que se declaran dentro de una función o bloque de código específico y solo son accesibles dentro de ese ámbito en particular. Tienen un alcance local y no pueden ser accedidas desde fuera de la función o bloque en el que se declararon.
 
-Movimiento funcionLocal() {
+movimiento funcionLocal() {
     Roca contador_local = 0; // Variable local
     
     contador_local++;
-    Grunido("Contador local incrementado a: ", contador_local);
+    grunido("Contador local incrementado a: ", contador_local);
 }
 
 funcionLocal(); // Llamada a la función
