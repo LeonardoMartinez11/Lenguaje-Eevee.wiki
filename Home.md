@@ -41,3 +41,7 @@ Al igual que en las estructuras de control se han usado diferentes nombres de pe
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/7560a045-f817-456d-9564-93edf7701af5" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PUBLIC)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/74bb8bc4-9d76-414b-a469-59b93180a37f" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PRIVATE)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/238065b6-ce84-4401-866d-1844c4d91528" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PROTECTED)
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/1276e6b2-837b-412f-a4d2-9912fe1d841a" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/DEFAULT)
+
+
+
