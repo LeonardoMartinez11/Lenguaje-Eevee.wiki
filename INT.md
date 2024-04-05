@@ -12,10 +12,10 @@ Roca y = 20;
 
 Slow (x < y) {
 
-    Gruñido("x es menor que y");
+    Grunido("x es menor que y");
 
 } king {
 
-    Gruñido("x no es menor que y");
+    Grunido("x no es menor que y");
 }
 
