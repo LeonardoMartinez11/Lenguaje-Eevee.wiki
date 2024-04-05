@@ -76,7 +76,7 @@ incrementarContadorGlobal(); // Llamada a la función
 * **Alcance Local:** Las variables locales son aquellas que se declaran dentro de una función o bloque de código específico y solo son accesibles dentro de ese ámbito en particular. Tienen un alcance local y no pueden ser accedidas desde fuera de la función o bloque en el que se declararon.
 
 movimiento funcionLocal() {
-    Roca contador_local = 0; // Variable local
+    roca contador_local = 0; // Variable local
     
     contador_local++;
     grunido("Contador local incrementado a: ", contador_local);
@@ -87,23 +87,23 @@ funcionLocal(); // Llamada a la función
 
 * **Alcance de Bloque:** como C o C++, las variables pueden tener un alcance de bloque, lo que significa que solo son accesibles dentro del bloque de código en el que se declararon. Esto permite una mayor encapsulación y previene la contaminación del espacio de nombres.
 
-Movimiento funcionParametro(Roca valor) {
-    Grunido("El valor del parámetro es: ", valor);
+movimiento funcionParametro(Roca valor) {
+    grunido("El valor del parámetro es: ", valor);
 }
 
 funcionParametro(42); // Llamada a la función con un argumento
 
 * **Alcance de Parámetro:** En las funciones, los parámetros tienen un alcance local y solo son accesibles dentro de la función en la que se declararon. Funcionan como variables locales dentro de la función.
 
-Movimiento funcionBloque() {
+movimiento funcionBloque() {
     {
-        Roca variable_bloque = 10; // Variable de bloque
-        Grunido("Variable de bloque dentro del primer bloque: ", variable_bloque);
+        roca variable_bloque = 10; // Variable de bloque
+        grunido("Variable de bloque dentro del primer bloque: ", variable_bloque);
     }
 
     {
-        Roca variable_bloque = 20; // Variable de bloque con el mismo nombre en otro bloque
-        Grunido("Variable de bloque dentro del segundo bloque: ", variable_bloque);
+        roca variable_bloque = 20; // Variable de bloque con el mismo nombre en otro bloque
+        grunido("Variable de bloque dentro del segundo bloque: ", variable_bloque);
     }
 }
 
