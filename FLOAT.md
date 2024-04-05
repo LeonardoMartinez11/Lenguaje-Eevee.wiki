@@ -14,9 +14,9 @@ agua suma = numero1 + numero2;
 
 agua resta = numero1 - numero2;
 
-Grunido("La suma de los números es: ") + suma;
+grunido("La suma de los números es: ") + suma;
 
-Grunido("La resta de los números es: ") + resta;
+grunido("La resta de los números es: ") + resta;
 
 contraataque 0;
 
