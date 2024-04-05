@@ -14,7 +14,7 @@ Para la mayoría de palabras reservadas que usaremos en nuestro lenguaje en cuan
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/d730ef45-784e-4f8e-ab6f-d835cd5c5551" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ROCA)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/fca6e395-05fd-4210-92ed-56b4bb8ae368" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/AGUA)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/c7eb41f5-d5c7-4ebc-bbfe-f7789086a588" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ACERO)
-[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/013e6c5b-01de-489b-99e9-8408b99a0b1d" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/FUEGO)
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/013e6c5b-01de-489b-99e9-8408b99a0b1d" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/CHAR)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/613c66f7-5e8d-4663-9384-fcd2079753ea" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/BOOLEAN)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/8700493b-e9c3-4495-a1dd-f9a8893feae5" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ARRAY)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/00a6131c-6808-4b57-bcb8-cb72cfa16e42" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ENUM)
@@ -31,7 +31,7 @@ En las estructuras de control, se utilizaron diferentes juegos de nombres de per
 ## Ciclos
 Al igual que en las estructuras de control se han usado diferentes nombres de personajes de Pokémon para definir los ciclos:
 
-[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/2c206eaf-afb5-4422-a1e2-3e368875bfa3" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/WHILE)
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/2c206eaf-afb5-4422-a1e2-3e368875bfa3" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/KLINK)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/dc54b9f3-dd9e-4b90-a8b2-814ddc4a0599" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/DO-WHILE)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/522d68e4-597f-445e-b31c-c0e7a89fc1b5" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/FOR)
 
