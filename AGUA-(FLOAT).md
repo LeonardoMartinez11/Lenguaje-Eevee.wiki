@@ -16,5 +16,5 @@ Ejemplo:
         // Imprimir el valor de la variable
         Gruñido("El valor de la variable 'numero' es: ", numero);
     }
-}
+    }
 
