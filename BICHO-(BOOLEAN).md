@@ -10,13 +10,13 @@ Estos valores son utilizados para realizar comparaciones y tomar decisiones en e
 
 Ejemplo:
 
-     Ditto EjemploBicho {
-    Movimiento principal() {
+     ditto EjemploBicho {
+    movimiento principal() {
         // Declaración e inicialización de una variable tipo Bicho (Boolean)
-        Bicho esCierto = Antídoto; // Verdadero
+        bicho esCierto = Antídoto; // Verdadero
         
         // Imprimir el valor de la variable
-        Gruñido("El valor de la variable 'esCierto' es: ", esCierto);
+        grunido("El valor de la variable 'esCierto' es: ", esCierto);
     }
      }
 
