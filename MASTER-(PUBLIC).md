@@ -3,3 +3,23 @@
 
  Los miembros públicos de una clase son aquellos que están destinados a ser utilizados por código externo a la clase, como funciones miembro para 
  interactuar con los objetos de la clase o para proporcionar funcionalidades específicas.
+
+Ejemplo:
+
+     master ditto ClasePublica {
+    // Declaración de una variable pública
+    master Roca variablePublica = 10;
+
+    // Declaración de un método público
+    master Movimiento metodoPublico() {
+        grunido("¡Este es un método público!");
+    }
+     }
+     ditto EjemploPublico {
+    Movimiento principal() {
+        // Acceso a la variable y al método públicos desde otra clase
+        ClasePublica objeto = ecl ClasePublica();
+        gruñido("El valor de la variable pública es: ", objeto.variablePublica);
+        objeto.metodoPublico();
+    }
+    }
