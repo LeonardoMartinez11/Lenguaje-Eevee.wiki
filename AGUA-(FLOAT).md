@@ -14,7 +14,7 @@ Ejemplo:
         Agua numero = 3.14;
         
         // Imprimir el valor de la variable
-        Gruñido("El valor de la variable 'numero' es: ", numero);
+        Grunido("El valor de la variable 'numero' es: ", numero);
     }
     }
 
