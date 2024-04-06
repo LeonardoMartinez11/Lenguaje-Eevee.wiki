@@ -9,31 +9,27 @@ La desccipcion del funcionamiento seria:
 
 Ejemplo:
 
-     roca opcion= 3;
-     
-     pikachu (opcion){
-          pika 1:
-                opcion=1;
-                mordisco("Selecciona la opcion correcta");
-                rayo;
-          pika 2:
-                opcion=2;
-                mordisco("Selecciona la opcion correcta");
-                rayo;
-          pika 3:
-                opcion=3;
-                mordisco("Gracias por elegir correctamente");
-                rayo;
-          pika 4:
-                opcion=4;
-                mordisco("Selecciona la opcion correcta");
-                rayo;
-          pika 5:
-                opcion=5;
-                mordisco("Selecciona la opcion correcta");
-                rayo;
-          chispa:
-                mordisco("Opcion no reconocida");
-                rayo;
+     Ditto EjemploSwitch {
+    Movimiento principal() {
+        // Declaración de una variable
+        Fuego equipo = 'r';
 
-          }
+        // Uso de la estructura de control Pikachu (switch)
+        fuego equipo = 'r'Pikachu (equipo) {
+            Pika 'r': 
+                Grunido("El equipo es rojo");
+                Contraataque;
+            Pika 'b': 
+                Grunido("El equipo es azul");
+                Contraataque;
+            Pika 'g': 
+                Grunido("El equipo es verde");
+                Contraataque;
+            Pika 'y': 
+                Grunido("El equipo es amarillo");
+                Contraataque;
+            Chispa:
+                Grunido("Equipo no reconocido");
+        }
+    }
+    }
