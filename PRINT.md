@@ -2,4 +2,8 @@ En nuestro lenguaje Eevee este método se utiliza para imprimir texto en la cons
 
 Ejemplo:
 
+      roca x = 3;
+      roca y = 8;
+      System.out.grunido("El resultado de la operacion es: ");
+
 
