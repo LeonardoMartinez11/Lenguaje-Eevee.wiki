@@ -9,7 +9,7 @@ Ejemplo:
 
     // Declaración de un método protegido
     super movimiento metodoprotegido() {
-        gruñido("¡Este es un método protegido!");
+        grunido("¡Este es un método protegido!");
     }
     }
 
@@ -17,7 +17,7 @@ Ejemplo:
     movimiento principal() {
         // Acceso a miembros protegidos desde otra clase del mismo paquete
         claseprotegida objeto = ecl claseprotegida();
-        gruñido("El valor de la variable protegida es: ", objeto.variableprotegida);
+        grunido("El valor de la variable protegida es: ", objeto.variableprotegida);
         objeto.metodoprotegido();
     }
     }
