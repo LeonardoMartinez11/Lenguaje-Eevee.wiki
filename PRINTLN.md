@@ -1,4 +1,4 @@
- Este método en nuestro lenguaje de Eevee se llama Mordisco, se utiliza principalmente para imprimir mensajes o resultados en la consola estándar de Java. Puedes utilizar println para imprimir texto, valores de variables, resultados de operaciones, y más, y cada llamada a println resultará en una nueva línea en la salida. Es particularmente útil para proporcionar una salida bien formateada y legible para el usuario o para depurar el código, donde la organización de la salida es importante.
+ Este método en nuestro lenguaje de Eevee se llama Mordisco, se utiliza principalmente para imprimir mensajes o resultados en la consola estándar de Java. Puedes utilizar Mordisco para imprimir texto, valores de variables, resultados de operaciones, y más, y cada llamada a Mordisco resultará en una nueva línea en la salida. Es particularmente útil para proporcionar una salida bien formateada y legible para el usuario o para depurar el código, donde la organización de la salida es importante.
 
 Ejemplo: 
      
