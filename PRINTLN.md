@@ -6,9 +6,11 @@ Ejemplo:
  roca y = 4;
 
 // Imprimir resultados en líneas separadas
+
 System.out.mordisco("El valor de x es: " + x);
 System.out.mordisco("El valor de y es: " + y);
 
 // Imprimir un mensaje en una nueva línea
+
 System.out.mordisco("Resultado de la suma: " + (x + y));
 System.out.mordisco("finalizacion de la prueba");
