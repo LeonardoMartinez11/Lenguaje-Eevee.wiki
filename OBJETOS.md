@@ -17,9 +17,9 @@
         // Llamada a un movimiento del objeto
         objeto.gruñidoAlakzan();
     }
-}
+    }
 
-Ditto Ditto {
+     Ditto Ditto {
     Movimiento gruñidoAlakzan() {
         Gruñido("¡Hola desde el movimiento 'gruñidoAlakzan' de la clase Alakzan!");
     }
