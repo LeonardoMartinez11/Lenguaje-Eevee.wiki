@@ -8,8 +8,8 @@ De nuestra parte utilizamos el tipo de elemento de los Pokémon para la definici
 
 Ejemplo:
 
-Ditto EjemploRoca {
-    Movimiento principal() {
+     Ditto EjemploRoca {
+       Movimiento principal() {
         // Declaración e inicialización de una variable tipo Roca (Entero)
         Roca numero = 10;
         
