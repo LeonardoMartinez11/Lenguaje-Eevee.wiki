@@ -6,3 +6,26 @@
 
   Proporciona un ámbito para las constantes y mejora la legibilidad y mantenibilidad del código. También se consideran tipos completos, lo que significa 
   que puedes declarar variables de tipo Combee directamente, sin la palabra clave Combee.
+
+Ejemplo:
+
+     Ditto EjemploCombee {
+    // Definición de la enumeración Combee
+    Combee DiaSemana {
+        Enum Lunes,
+        Enum Martes,
+        Enum Miércoles,
+        Enum Jueves,
+        Enum Viernes,
+        Enum Sábado,
+        Enum Domingo
+    }
+    
+         Movimiento principal() {
+        // Uso de la enumeración Combee
+        DiaSemana diaActual = DiaSemana.Lunes;
+        
+        // Imprimir el valor del día actual
+        Gruñido("El día actual es: ", diaActual);
+    }
+   }
