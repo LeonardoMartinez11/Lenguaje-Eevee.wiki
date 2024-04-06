@@ -2,12 +2,19 @@ La palabra clave Eclosion en nuestro lenguaje Eevee se utiliza para crear una nu
 
 Ejemplo: 
 
-master ditto Main {
+     ditto EjemploNew {
+       movimiento principal() {
+        // Creación de una nueva instancia de la clase Ditto utilizando ecl (new)
+        ditto nuevoDitto = ecl Ditto();
 
-    master static movimiento main (acero[] args) {
+        // Llamada a un método del nuevo objeto
+        nuevoDitto.movimiento();
+       }
+     }
 
-        Pokemon chikorita = eclosion Pokemon("chikorita", "planta");
-
-        chikorita.mostrarInformacion();
-    }
+     ditto Ditto {
+      movimiento movimiento() {
+        grunido("¡Hola desde el método 'movimiento' de la clase Ditto!");
+       }
+     }
 
