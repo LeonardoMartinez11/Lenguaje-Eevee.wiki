@@ -2,8 +2,7 @@ En nuestro lenguaje Eevee este método se llama Grunido y se utiliza para imprim
 
 Ejemplo:
 
-      roca x = 3;
-      roca y = 8;
-      grunido("El resultado de la operacion es: ");
+     grunido("¡Hola, mundo!");
+
 
 
