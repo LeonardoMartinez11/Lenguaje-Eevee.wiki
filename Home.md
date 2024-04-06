@@ -18,7 +18,7 @@ Para la mayoría de palabras reservadas que usaremos en nuestro lenguaje en cuan
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/613c66f7-5e8d-4663-9384-fcd2079753ea" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/BICHO)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/8700493b-e9c3-4495-a1dd-f9a8893feae5" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ONIX)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/00a6131c-6808-4b57-bcb8-cb72cfa16e42" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/COMBEE)
-[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/b46aab28-c033-4807-bbe2-212fbd202ea7" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/OBJECTS)
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/b46aab28-c033-4807-bbe2-212fbd202ea7" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/OBJETOS)
 
 
 
