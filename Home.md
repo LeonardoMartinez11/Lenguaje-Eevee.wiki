@@ -74,10 +74,10 @@ Esta sección hace referencia a otras palabras clave que pueden estar presentes 
 * Alcance local: las variables locales son aquellas que se declaran dentro de una función o bloque de código específico y solo son accesibles dentro de ese ámbito en particular. tienen un alcance local y no pueden ser accedidas desde fuera de la función o bloque en el que se declararon.
 
          movimiento funcionlocal() {
-    roca contador_local = 0; // variable local
-    contador_local++;
-    grunido("contador local incrementado a: ", contador_local);
-     }
+        roca contador_local = 0; // variable local
+        contador_local++;
+        grunido("contador local incrementado a: ", contador_local);
+        }
          funcionlocal(); // llamada a la función
 
 
