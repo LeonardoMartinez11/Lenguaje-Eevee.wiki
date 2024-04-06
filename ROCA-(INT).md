@@ -8,10 +8,13 @@ De nuestra parte utilizamos el tipo de elemento de los Pokémon para la definici
 
 Ejemplo:
 
-     roca x = 10; //primero definimos el tipo entero, continuando con el nombre y su valor
-     roca y = 20;
-     slow (x < y) {
-        grunido("x es menor que y");
-     } king {
-        grunido("x no es menor que y");
-     }
+Ditto EjemploRoca {
+    Movimiento principal() {
+        // Declaración e inicialización de una variable tipo Roca (Entero)
+        Roca numero = 10;
+        
+        // Imprimir el valor de la variable
+        Gruñido("El valor de la variable 'numero' es: ", numero);
+    }
+}
+
