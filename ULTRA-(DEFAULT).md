@@ -8,7 +8,7 @@ Ejemplo:
 
     // Declaración de un método con modificador de acceso predeterminado
     ultra movimiento metodopredeterminado() {
-        gruñido("¡Este es un método predeterminado!");
+        grunido("¡Este es un método predeterminado!");
     }
     }
 
@@ -16,7 +16,7 @@ Ejemplo:
     movimiento principal() {
         // Acceso a miembros predeterminados desde otra clase del mismo paquete
         clasepredeterminada objeto = ecl clasepredeterminada();
-        gruñido("El valor de la variable predeterminada es: ", objeto.variablepredeterminada);
+        grunido("El valor de la variable predeterminada es: ", objeto.variablepredeterminada);
         objeto.metodopredeterminado();
     }
     }
