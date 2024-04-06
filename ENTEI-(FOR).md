@@ -9,11 +9,11 @@ El funcionamiento de este ciclo es el siguiente:
 
 Ejemplo:
 
-     Ditto EjemploFor {
-    Movimiento principal() {
-        // Uso de un bucle Entei (for) para imprimir los números del 1 al 5
-        Entei (Roca contador = 1; contador <= 5; contador++) { 
-            Grunido("El contador es: ", contador); 
+     ditto EjemploFor {
+    movimiento principal() {
+        // Uso de un bucle entei (for) para imprimir los números del 1 al 5
+        entei (Roca contador = 1; contador <= 5; contador++) { 
+            grunido("El contador es: ", contador); 
         }
     }
     }
