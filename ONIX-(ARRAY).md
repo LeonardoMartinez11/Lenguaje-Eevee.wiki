@@ -10,17 +10,17 @@ Seleccionamos a Onix para representar un arreglo ya que es muy similar al cuerpo
 
 Ejemplo:
 
-     Ditto EjemploOnix {
-    Movimiento principal() {
+     ditto EjemploOnix {
+    movimiento principal() {
         // Declaración e inicialización de un array tipo Onix (Array)
-        Onix[] numeros = {1, 2, 3, 4, 5};
+        onix[] numeros = {1, 2, 3, 4, 5};
         
         // Imprimir los elementos del array
-        Gruñido("Los elementos del array 'numeros' son: ");
+        grunido("Los elementos del array 'numeros' son: ");
         
         // Utilizar el ciclo Entei (for) para iterar sobre el array
-        Entei(Roca i = 0; i < tamaño(numeros); i++) {
-            Gruñido(numeros[i]);
+        entei(roca i = 0; i < tamaño(numeros); i++) {
+            grunido(numeros[i]);
         }
     }
      }
