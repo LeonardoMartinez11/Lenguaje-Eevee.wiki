@@ -10,13 +10,13 @@ Elegimos el tipo fuego para el char debido a que este es un elemento fundamental
 
 Ejemplo:
 
-     Ditto EjemploFuego {
-    Movimiento principal() {
+     ditto EjemploFuego {
+    movimiento principal() {
         // Declaración e inicialización de una variable tipo Fuego (Char)
-        Fuego letra = 'a';
+        fuego letra = 'a';
         
         // Imprimir el valor de la variable
-        Gruñido("El valor de la variable 'letra' es: ", letra);
+        grunido("El valor de la variable 'letra' es: ", letra);
     }
     }
 
