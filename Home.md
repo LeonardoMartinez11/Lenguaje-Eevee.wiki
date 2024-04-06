@@ -63,11 +63,11 @@ Esta sección hace referencia a otras palabras clave que pueden estar presentes 
 
 * Alcance global: las variables globales son aquellas que se declaran fuera de cualquier función o bloque de código y están disponibles para todo el programa. tienen un alcance global y pueden ser accedidas desde cualquier parte del programa.
 
-    roca contador_global = 0; // variable global
-   movimiento incrementarcontadorglobal() {
-    contador_global++;
-    grunido("contador global incrementado a: ", contador_global);
-     }
+        roca contador_global = 0; // variable global
+        movimiento incrementarcontadorglobal() {
+        contador_global++;
+        grunido("contador global incrementado a: ", contador_global);
+        }
         incrementarcontadorglobal(); // llamada a la función
 
 
