@@ -56,8 +56,8 @@ Esta sección hace referencia a otras palabras clave que pueden estar presentes 
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/ef448c00-e0be-4f66-8bde-072024d74380" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/DITTO-(CLASS))
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/e7250bdd-369a-4abf-8f41-f922eb3d6635" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ECLOSION-(NEW))
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/7d31afaf-a035-4e58-b317-1cca7f1bf1b1" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/CONTRAATAQUE-(RETURN))
-[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/76292df1-992d-4c52-bc12-15971a77d91d" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/TRUE)
-[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/b6b6f4c4-f8bc-49f2-bfea-983069e97c26" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/FALSE)
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/76292df1-992d-4c52-bc12-15971a77d91d" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ANTIDOTO-(TRUE))
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/b6b6f4c4-f8bc-49f2-bfea-983069e97c26" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/VENENO-(FALSE))
 
 ## Alcance de variables 
 *** Alcance Global:** Las variables globales son aquellas que se declaran fuera de cualquier función o bloque de código y están disponibles para todo el programa. Tienen un alcance global y pueden ser accedidas desde cualquier parte del programa.
