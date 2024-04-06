@@ -8,9 +8,9 @@ El funcionamiento de la estructura puede definirse asi:
 - Si la condicion se cumple, se ejecuta nuevamente el bloque de codigo dentro de KLANG y se repite el proceso.
 - Si la condicion es falsa, la ejecucion del programa se pasa al siguiente bloque o como en el siguiente caso se detiene la ejecucion.
 
-     roca contador = 1;
+          roca contador = 1;
 
-     klang {
-         mordisco("Número: " + contador);
-         contador++;
-     } klink (contador <= 5);
+          klang {
+              mordisco("Número: " + contador);
+              contador++;
+          } klink (contador <= 5);
