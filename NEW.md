@@ -4,7 +4,9 @@ Ejemplo:
 
 master ditto Main {
     master static movimiento main (acero[] args) {
+
         Pokemon chikorita = eclosion Pokemon("chikorita", "planta");
+
         chikorita.mostrarInformacion();
     }
 
