@@ -1,4 +1,4 @@
-  Objetos -> Objects 
+  Objects -> Objetos 
 
   Es una instancia concreta de una clase que combina datos y comportamiento. En la programación orientada a objetos, una clase es una plantilla para la 
   creación de objetos, mientras que los objetos son instancias individuales de esa clase.
