@@ -42,7 +42,7 @@ Los modificadores de acceso son palabras clave utilizadas en la programación pa
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/74bb8bc4-9d76-414b-a469-59b93180a37f" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/POKE-(PRIVATE))
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/238065b6-ce84-4401-866d-1844c4d91528" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/SUPER-(PROTECTED))
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/8869419c-8d74-43f9-8bbd-9618dcd5aede" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ULTRA-(DEFAULT))
-[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/439a3991-27e8-4bab-8486-8abf3f6c9978" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/VOID)
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/439a3991-27e8-4bab-8486-8abf3f6c9978" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/MOVIMIENTO-(VOID))
 
 ## Impresión de información
 Dentro de todo lenguaje de programación podemos encontrar ciertas palabras reservadas que cumplen la función de imprimir/mostrar textos, generalmente mostrados en consola. En este caso se han selecciona movimientos de ataque que puedan representarlos:
