@@ -7,4 +7,20 @@
   través de métodos proporcionados por la clase. Esto permite una programación más modular, permitiendo la separación de responsabilidades y facilitando el 
   mantenimiento del código.
   
-  
+  Ejemplo:
+
+     Ditto Alakzan {
+    Movimiento principal() {
+        // Creación de un objeto tipo Alakzan
+        Ditto objeto = ecl Ditto();
+        
+        // Llamada a un movimiento del objeto
+        objeto.gruñidoAlakzan();
+    }
+}
+
+Ditto Ditto {
+    Movimiento gruñidoAlakzan() {
+        Gruñido("¡Hola desde el movimiento 'gruñidoAlakzan' de la clase Alakzan!");
+    }
+    }
