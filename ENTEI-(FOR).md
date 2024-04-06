@@ -7,13 +7,13 @@ El funcionamiento de este ciclo es el siguiente:
 - En cada iteracion se actualiza el valor de la variable de rastreo. Esto puede ser sumado o restado al valor inicial.
 - Esto en cada iteracion el bloque de codigo se ejecuta hasta que termina el ciclo.
 
-        roca limiteSuperior = 10;
-        roca suma = 0;
+Ejemplo:
 
-        entei (roca i = 1; i <= limiteSuperior; i++) {
-            slow (i % 2 == 0) {
-                suma += i;
-            }
+     Ditto EjemploFor {
+    Movimiento principal() {
+        // Uso de un bucle Entei (for) para imprimir los números del 1 al 5
+        Entei (Roca contador = 1; contador <= 5; contador++) { 
+            Grunido("El contador es: ", contador); 
         }
-
-        mordisco("La suma de los números pares hasta "+limiteSuperior+"es: "+suma);
+    }
+    }
