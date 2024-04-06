@@ -60,50 +60,40 @@ Esta sección hace referencia a otras palabras clave que pueden estar presentes 
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/b6b6f4c4-f8bc-49f2-bfea-983069e97c26" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/VENENO-(FALSE))
 
 ## Alcance de variables 
-*** Alcance Global:** Las variables globales son aquellas que se declaran fuera de cualquier función o bloque de código y están disponibles para todo el programa. Tienen un alcance global y pueden ser accedidas desde cualquier parte del programa.
 
-`roca contador_global = 0; // Variable global`
+* Alcance global: las variables globales son aquellas que se declaran fuera de cualquier función o bloque de código y están disponibles para todo el programa. tienen un alcance global y pueden ser accedidas desde cualquier parte del programa.
 
-`movimiento incrementarContadorGlobal() {`
-    `contador_global++;`
-    `grunido("Contador global incrementado a: ", contador_global);`
-`}`
+    roca contador_global = 0; // variable global
+   movimiento incrementarcontadorglobal() {
+    contador_global++;
+    grunido("contador global incrementado a: ", contador_global);
+     }
+        incrementarcontadorglobal(); // llamada a la función
 
-`incrementarContadorGlobal(); // Llamada a la función`
 
+* Alcance local: las variables locales son aquellas que se declaran dentro de una función o bloque de código específico y solo son accesibles dentro de ese ámbito en particular. tienen un alcance local y no pueden ser accedidas desde fuera de la función o bloque en el que se declararon.
 
-* **Alcance Local:** Las variables locales son aquellas que se declaran dentro de una función o bloque de código específico y solo son accesibles dentro de ese ámbito en particular. Tienen un alcance local y no pueden ser accedidas desde fuera de la función o bloque en el que se declararon.
-
-`movimiento funcionLocal() {`
-    `roca contador_local = 0; // Variable local`
-    
+         movimiento funcionlocal() {
+    roca contador_local = 0; // variable local
     contador_local++;
-    grunido("Contador local incrementado a: ", contador_local);
-`}`
+    grunido("contador local incrementado a: ", contador_local);
+     }
+         funcionlocal(); // llamada a la función
 
-`funcionLocal(); // Llamada a la función`
 
+* Alcance de bloque: como c o c++, las variables pueden tener un alcance de bloque, lo que significa que solo son accesibles dentro del bloque de código en el que se declararon. esto permite una mayor encapsulación y previene la contaminación del espacio de nombres.
 
-* **Alcance de Bloque:** como C o C++, las variables pueden tener un alcance de bloque, lo que significa que solo son accesibles dentro del bloque de código en el que se declararon. Esto permite una mayor encapsulación y previene la contaminación del espacio de nombres.
+      movimiento funcionbloque() {
+       {
+        roca variable_bloque = 10; // variable de bloque
+        grunido("variable de bloque dentro del primer bloque: ", variable_bloque);
+       }
 
-`movimiento funcionParametro(Roca valor) {`
-    `grunido("El valor del parámetro es: ", valor);`
-`}`
+       {
+        roca variable_bloque = 20; // variable de bloque con el mismo nombre en otro bloque
+        grunido("variable de bloque dentro del segundo bloque: ", variable_bloque);
+       }
+      }
 
-`funcionParametro(42); // Llamada a la función con un argumento`
+      funcionbloque(); // llamada a la función
 
-* **Alcance de Parámetro:** En las funciones, los parámetros tienen un alcance local y solo son accesibles dentro de la función en la que se declararon. Funcionan como variables locales dentro de la función.
-
-`movimiento funcionBloque() {`
-    {
-        roca variable_bloque = 10; // Variable de bloque`
-        grunido("Variable de bloque dentro del primer bloque: ", variable_bloque);
-    }
-
-    {
-        roca variable_bloque = 20; // Variable de bloque con el mismo nombre en otro bloque
-        grunido("Variable de bloque dentro del segundo bloque: ", variable_bloque);
-    }
-`}`
-
-`funcionBloque(); // Llamada a la función`
