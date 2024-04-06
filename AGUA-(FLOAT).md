@@ -8,17 +8,13 @@ En este caso seleccionamos el tipo de agua, ya que los números decimales pueden
 
 Ejemplo:
 
-     agua numero1 = 10.5; 
-
-     agua numero2 = 2.36;
-
-     agua suma = numero1 + numero2;
-
-     agua resta = numero1 - numero2;
-
-     grunido("La suma de los números es: ") + suma;
-
-     grunido("La resta de los números es: ") + resta;
-
-     contraataque 0;
+     Ditto EjemploAgua {
+    Movimiento principal() {
+        // Declaración e inicialización de una variable tipo Agua (Float)
+        Agua numero = 3.14;
+        
+        // Imprimir el valor de la variable
+        Gruñido("El valor de la variable 'numero' es: ", numero);
+    }
+}
 
