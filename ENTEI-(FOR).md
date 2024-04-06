@@ -1,0 +1,1 @@
+El ciclo ENTEI en EEVEE se utiliza para ejecutar un bloque de código un número específico de veces. Es útil cuando sabes exactamente cuántas veces quieres repetir un bloque de código.
