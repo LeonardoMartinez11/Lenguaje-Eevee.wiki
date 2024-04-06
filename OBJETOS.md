@@ -9,18 +9,18 @@
   
   Ejemplo:
 
-     Ditto Alakzan {
-    Movimiento principal() {
+     ditto alakzan {
+    movimiento principal() {
         // Creación de un objeto tipo Alakzan
-        Ditto objeto = ecl Ditto();
+        ditto objeto = ecl ditto();
         
         // Llamada a un movimiento del objeto
-        objeto.gruñidoAlakzan();
+        objeto.grunidoalakzan();
     }
     }
 
-     Ditto Ditto {
-    Movimiento gruñidoAlakzan() {
-        Gruñido("¡Hola desde el movimiento 'gruñidoAlakzan' de la clase Alakzan!");
+     ditto Ditto {
+    movimiento gruñidoAlakzan() {
+        grunido("¡Hola desde el movimiento 'gruñidoAlakzan' de la clase Alakzan!");
     }
     }
