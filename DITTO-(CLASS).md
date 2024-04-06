@@ -9,12 +9,12 @@ Ejemplo:
 
     // Constructor de la clase
     master Pokemon(acero nombre, acero tipo) {
-        this.nombre = nombre;
-        this.tipo = tipo;
+        este.nombre = nombre;
+        este.tipo = tipo;
     }
 
     // Método para mostrar información del Pokémon
     master movimiento mostrarInformacion() {
-        System.out.grunido("Nombre: " + nombre);
-        System.out.grunido("Tipo: " + tipo);
+        grunido("Nombre: " + nombre);
+        grunido("Tipo: " + tipo);
     }
