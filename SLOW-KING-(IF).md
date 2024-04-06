@@ -14,22 +14,19 @@ Si la condicion es falsa procede a evaluar o ejecutar el codigo asociado luego d
 
 Si fuera necesario evaluar mas condiciones se procede a utilizar "SLOW KING" y en la ultima condicion a evaluar es utilizada la condicion KING. 
 
-Ejemplo 1:
+Ejemplo :
 
-     roca numero=10;
-     slow (numero=8){
-               mordisco << "El numero es mayor a 8"<<;
-          } king {
-               mordisco << "El numero es menor a 8"<<;
-          }
+     Ditto EjemploIf {
+    Movimiento principal() {
+        // Declaración de variables
+        Roca x = 10;
+        Roca y = 20;
 
-Ejemplo 2:
-
-     roca numero = 15;
-     slow (numero<10){
-               mordisco << "El numero es menor a 10" <<;
-           } slow king (numero>10){
-               mordisco << "El numero es mayor a 10" <<;
-           } king {
-               mordisco << "El numero es: ", numero <<
-           }
+        // Uso de la estructura condicional Slow (if)
+        Slow (x < y) {
+            Grunido("x es menor que y");
+        } king {
+            Grunido("x no es menor que y");
+        }
+    }
+    }
