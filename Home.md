@@ -48,7 +48,7 @@ Los modificadores de acceso son palabras clave utilizadas en la programación pa
 Dentro de todo lenguaje de programación podemos encontrar ciertas palabras reservadas que cumplen la función de imprimir/mostrar textos, generalmente mostrados en consola. En este caso se han selecciona movimientos de ataque que puedan representarlos:
 
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/8b64f2f9-2621-4461-9aeb-697ce2724d14" alt="" width="200">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/GRUÑIDO-(PRINT))
-[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/00713834-bd83-46dc-9450-7e8df952541b" alt="" width="200">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PRINTLN)
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/00713834-bd83-46dc-9450-7e8df952541b" alt="" width="200">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/MORDISCO-(PRINTLN))
 
 ## Otras palabras clave
 Esta sección hace referencia a otras palabras clave que pueden estar presentes dentro del código:
