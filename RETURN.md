@@ -3,6 +3,10 @@ La palabra clave contraataque en nuestro lenguaje Eevee se utiliza para devolver
 Ejemplo: 
 
 master ditto Ejemcontraataque {
+
     master static roca suma(roca a, roca b) {
+
         roca resultado = a + b;
+
         contraataque resultado; // Devuelve la suma de a y b
+}
