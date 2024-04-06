@@ -10,7 +10,7 @@ Ejemplo:
 
     // Declaración de un método privado
     poke movimiento metodoprivado() {
-        gruñido("¡Este es un método privado!");
+        grunido("¡Este es un método privado!");
     }
     }
 
@@ -18,7 +18,7 @@ Ejemplo:
     movimiento principal() {
         // No se puede acceder a miembros privados desde otra clase
         // claseprivada objeto = ecl claseprivada();
-        // gruñido("El valor de la variable privada es: ", objeto.variableprivada);
+        // grunido("El valor de la variable privada es: ", objeto.variableprivada);
         // objeto.metodoprivado();
     }
     }
