@@ -8,13 +8,13 @@ De nuestra parte utilizamos el tipo de elemento de los Pokémon para la definici
 
 Ejemplo:
 
-     Ditto EjemploRoca {
-       Movimiento principal() {
+     ditto EjemploRoca {
+       movimiento principal() {
         // Declaración e inicialización de una variable tipo Roca (Entero)
-        Roca numero = 10;
+        roca numero = 10;
         
         // Imprimir el valor de la variable
-        Grunido("El valor de la variable 'numero' es: ", numero);
+        grunido("El valor de la variable 'numero' es: ", numero);
          }
      }
 
