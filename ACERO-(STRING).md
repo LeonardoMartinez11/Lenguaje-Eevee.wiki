@@ -18,6 +18,6 @@ Ejemplo:
         Acero mensaje = "¡Hola, mundo!";
         
         // Imprimir el valor de la variable
-        Gruñido("El valor de la variable 'mensaje' es: ", mensaje);
+        Grunido("El valor de la variable 'mensaje' es: ", mensaje);
     }
      }
