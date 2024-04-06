@@ -4,6 +4,6 @@ Ejemplo:
 
       roca x = 3;
       roca y = 8;
-      System.out.grunido("El resultado de la operacion es: ");
+      grunido("El resultado de la operacion es: ");
 
 
