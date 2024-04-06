@@ -10,11 +10,14 @@ Elegimos el tipo fuego para el char debido a que este es un elemento fundamental
 
 Ejemplo:
 
-    fuego consonante = "B";
-    fuego vocal = "A";
+     Ditto EjemploFuego {
+    Movimiento principal() {
+        // Declaración e inicialización de una variable tipo Fuego (Char)
+        Fuego letra = 'a';
+        
+        // Imprimir el valor de la variable
+        Gruñido("El valor de la variable 'letra' es: ", letra);
+    }
+    }
 
-    grunido("La primera consonante del abecedario es:", consonante);
-    grunido("La primera vocal del abecedario es:", vocal);
-
-    contraataque 0;
 
