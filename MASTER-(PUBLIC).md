@@ -8,18 +8,18 @@ Ejemplo:
 
      master ditto ClasePublica {
     // Declaración de una variable pública
-    master Roca variablePublica = 10;
+    master roca variablePublica = 10;
 
     // Declaración de un método público
-    master Movimiento metodoPublico() {
+    master movimiento metodoPublico() {
         grunido("¡Este es un método público!");
     }
      }
      ditto EjemploPublico {
-    Movimiento principal() {
+    movimiento principal() {
         // Acceso a la variable y al método públicos desde otra clase
         ClasePublica objeto = ecl ClasePublica();
-        gruñido("El valor de la variable pública es: ", objeto.variablePublica);
+        grunido("El valor de la variable pública es: ", objeto.variablePublica);
         objeto.metodoPublico();
     }
     }
