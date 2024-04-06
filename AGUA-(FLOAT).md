@@ -8,13 +8,13 @@ En este caso seleccionamos el tipo de agua, ya que los números decimales pueden
 
 Ejemplo:
 
-     Ditto EjemploAgua {
-    Movimiento principal() {
+     ditto EjemploAgua {
+     movimiento principal() {
         // Declaración e inicialización de una variable tipo Agua (Float)
-        Agua numero = 3.14;
+        agua numero = 3.14;
         
         // Imprimir el valor de la variable
-        Grunido("El valor de la variable 'numero' es: ", numero);
+        grunido("El valor de la variable 'numero' es: ", numero);
     }
     }
 
