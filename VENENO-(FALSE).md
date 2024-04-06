@@ -4,7 +4,7 @@ Se utiliza comúnmente en expresiones booleanas para representar que una condici
 
 Ejemplo:
 
-     bicho esVerdadero = antídoto;
+     bicho esVerdadero = veneno;
 
      slow (esVerdadero) {
       mordisco("La condición es verdadera");
