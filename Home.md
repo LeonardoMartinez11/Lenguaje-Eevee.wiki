@@ -53,7 +53,7 @@ Dentro de todo lenguaje de programación podemos encontrar ciertas palabras rese
 ## Otras palabras clave
 Esta sección hace referencia a otras palabras clave que pueden estar presentes dentro del código:
 
-[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/ef448c00-e0be-4f66-8bde-072024d74380" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/CLASS)
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/ef448c00-e0be-4f66-8bde-072024d74380" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/DITTO-(CLASS))
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/e7250bdd-369a-4abf-8f41-f922eb3d6635" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/NEW)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/7d31afaf-a035-4e58-b317-1cca7f1bf1b1" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/RETURN)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/76292df1-992d-4c52-bc12-15971a77d91d" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/TRUE)
