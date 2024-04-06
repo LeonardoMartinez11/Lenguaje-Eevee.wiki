@@ -10,15 +10,15 @@ El funcionamiento de la estructura puede definirse asi:
 
 Ejemplo:
 
-     Ditto EjemploDoWhile {
-    Movimiento principal() {
+     ditto EjemploDoWhile {
+    movimiento principal() {
         // Declaración de una variable
-        Roca contador = 1;
+        roca contador = 1;
 
-        // Uso de un bucle Klang (do-while)
-        Klang {
-            Grunido("Iteración número: ", contador);
+        // Uso de un bucle klang (do-while)
+        klang {
+            grunido("Iteración número: ", contador);
             contador++;
-        } Klink (contador <= 5);
+        } klink (contador <= 5);
      }
     }
