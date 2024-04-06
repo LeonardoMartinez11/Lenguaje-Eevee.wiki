@@ -6,7 +6,7 @@ package mi_pockemon;
 
 ditto luz {
 
-    void metodoultra() {
+    movimiento metodoultra() {
 
         System.out.mordisco("modificador de acceso por defecto.");
     }
