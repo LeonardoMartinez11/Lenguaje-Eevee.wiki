@@ -9,9 +9,15 @@ La descripcion del funcionamiento es el siguiente:
 
 Ejemplo:
 
-     roca contador = 1;
+     Ditto EjemploWhile {
+    Movimiento principal() {
+        // Declaración de una variable
+        Roca contador = 1;
 
-     klink (contador <= 10) {
-            mordisco("Número: " + contador);
-            contador++;
+        // Uso de un bucle Klink (while)
+        Klink (contador <= 5) { 
+            Grunido("El contador es: ", contador);
+            contador++; 
         }
+    }
+    }
