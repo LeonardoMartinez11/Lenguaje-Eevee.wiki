@@ -9,14 +9,14 @@ La descripcion del funcionamiento es el siguiente:
 
 Ejemplo:
 
-     Ditto EjemploWhile {
-    Movimiento principal() {
+     ditto EjemploWhile {
+    movimiento principal() {
         // Declaración de una variable
-        Roca contador = 1;
+        roca contador = 1;
 
-        // Uso de un bucle Klink (while)
-        Klink (contador <= 5) { 
-            Grunido("El contador es: ", contador);
+        // Uso de un bucle klink (while)
+        klink (contador <= 5) { 
+            grunido("El contador es: ", contador);
             contador++; 
         }
     }
