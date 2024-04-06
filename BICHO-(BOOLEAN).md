@@ -10,13 +10,13 @@ Estos valores son utilizados para realizar comparaciones y tomar decisiones en e
 
 Ejemplo:
 
-     bicho mayor = true;
-
-        slow(menor_edad){
-           grunido("La persona es mayor de edad");
-        } king {
-           grunido("La persona es menor de edad");
-        }
-
-     contraataque 0;
+     Ditto EjemploBicho {
+    Movimiento principal() {
+        // Declaración e inicialización de una variable tipo Bicho (Boolean)
+        Bicho esCierto = Antídoto; // Verdadero
         
+        // Imprimir el valor de la variable
+        Gruñido("El valor de la variable 'esCierto' es: ", esCierto);
+    }
+     }
+
