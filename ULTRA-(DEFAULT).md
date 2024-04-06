@@ -2,12 +2,22 @@ En el lenguaje Eevee nuestro modificador de acceso Ultra, permite que los miembr
 
 Ejemplo:
 
-package mi_pockemon;
+      ultra ditto clasepredeterminada {
+    // Declaración de una variable con modificador de acceso predeterminado
+    ultra roca variablepredeterminada = 40;
 
-ditto luz {
+    // Declaración de un método con modificador de acceso predeterminado
+    ultra movimiento metodopredeterminado() {
+        gruñido("¡Este es un método predeterminado!");
+    }
+    }
 
-    movimiento metodoultra() {
-
-        System.out.mordisco("modificador de acceso por defecto.");
+     ditto ejemplopredeterminado {
+    movimiento principal() {
+        // Acceso a miembros predeterminados desde otra clase del mismo paquete
+        clasepredeterminada objeto = ecl clasepredeterminada();
+        gruñido("El valor de la variable predeterminada es: ", objeto.variablepredeterminada);
+        objeto.metodopredeterminado();
+    }
     }
 
