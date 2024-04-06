@@ -2,15 +2,4 @@
 
 Ejemplo: 
      
-     roca x = 2;
-     roca y = 4;
-
-     // Imprimir resultados en líneas separadas
-
-     mordisco("El valor de x es: " + x);
-     mordisco("El valor de y es: " + y);
-
-     // Imprimir un mensaje en una nueva línea
-
-     mordisco("Resultado de la suma: " + (x + y));
-     mordisco("finalizacion de la prueba");
+        mordisco("¡Hola, mundo!");
