@@ -12,16 +12,12 @@ Seleccionamos el tipo acero para representar el string debido a su resistencia y
 
 Ejemplo:
 
-     acero mensaje = "Hola mundo";
-
-     acero saludo = "Hola";
-
-     acero nombre = "Joe";
-
-     ola = saludo + nombre;
-
-     grunido("Saludo 1:", ola);
-
-     grunido("El mensaje grabado dentro de la contestadora es:", mensaje);
-
-     contraataque 0;
+         Ditto EjemploAcero {
+    Movimiento principal() {
+        // Declaración e inicialización de una variable tipo Acero (String)
+        Acero mensaje = "¡Hola, mundo!";
+        
+        // Imprimir el valor de la variable
+        Gruñido("El valor de la variable 'mensaje' es: ", mensaje);
+    }
+     }
