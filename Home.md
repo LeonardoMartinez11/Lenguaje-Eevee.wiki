@@ -39,7 +39,7 @@ Al igual que en las estructuras de control se han usado diferentes nombres de pe
 Los modificadores de acceso son palabras clave utilizadas en la programación para controlar la visibilidad y accesibilidad de variables, metodos y clases dentro de un programa. En este caso los modificadores de acceso se nombran basado en algunos tipos de pokeball´s conocidas:
 
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/7560a045-f817-456d-9564-93edf7701af5" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/MASTER-(PUBLIC))
-[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/74bb8bc4-9d76-414b-a469-59b93180a37f" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PRIVATE)
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/74bb8bc4-9d76-414b-a469-59b93180a37f" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/POKE-(PRIVATE))
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/238065b6-ce84-4401-866d-1844c4d91528" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/PROTECTED)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/8869419c-8d74-43f9-8bbd-9618dcd5aede" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ULTRA)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/439a3991-27e8-4bab-8486-8abf3f6c9978" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/VOID)
