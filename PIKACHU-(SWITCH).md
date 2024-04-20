@@ -18,16 +18,16 @@ Ejemplo:
         fuego equipo = 'r'Pikachu (equipo) {
             Pika 'r': 
                 Grunido("El equipo es rojo");
-                Contraataque;
+                chu;
             Pika 'b': 
                 Grunido("El equipo es azul");
-                Contraataque;
+                Chu;
             Pika 'g': 
                 Grunido("El equipo es verde");
-                Contraataque;
+                Chu;
             Pika 'y': 
                 Grunido("El equipo es amarillo");
-                Contraataque;
+                Chu;
             Chispa:
                 Grunido("Equipo no reconocido");
         }
