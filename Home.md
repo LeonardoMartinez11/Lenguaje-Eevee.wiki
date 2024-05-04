@@ -2,7 +2,7 @@
 ## Alfabeto
 * Letras del alfabeto español (a-z, A-Z)    [a-zA-Z]
 * Números (0-9)   [-|+]?[0-9]
-* Algunos caracteres especiales como +, -, *, /, =, :, (, ), {, }, [, ], etc.
+* Algunos caracteres especiales como +, -, *, /, =, :, (, ), {, }, [, ],$ etc.
 
 # PALABRAS CLAVE
 A continuación podremos visualizar una de las partes más importantes en un lenguaje de programación, las cuales son las palabras reservadas o clave de Eevee, las cuales cuenta con un significado específico y nos ayudan en la definición de la estructura, además que nos complementan las directrices para nuestros compilador, por lo que luego ejecutará correctamente el código.
