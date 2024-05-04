@@ -10,10 +10,10 @@ Ejemplo:
 
      ditto EjemploAgua {
      movimiento principal() {
-        // Declaración e inicialización de una variable tipo Agua (Float)
+        $$ Declaración e inicialización de una variable tipo Agua (Float)
         agua numero = 3.14;
         
-        // Imprimir el valor de la variable
+        $$ Imprimir el valor de la variable
         grunido("El valor de la variable 'numero' es: ", numero);
     }
     }
