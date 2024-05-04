@@ -1,3 +1,4 @@
+# Comentarioos ($$)
 Los comentarios se tratan de partes del programa no ejecutables que sirven como apoyo para los desarrolladores.
 
 ejemplo:
