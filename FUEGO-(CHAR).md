@@ -12,10 +12,10 @@ Ejemplo:
 
      ditto EjemploFuego {
     movimiento principal() {
-        // Declaración e inicialización de una variable tipo Fuego (Char)
+        $$ Declaración e inicialización de una variable tipo Fuego (Char)
         fuego letra = 'a';
         
-        // Imprimir el valor de la variable
+        $$ Imprimir el valor de la variable
         grunido("El valor de la variable 'letra' es: ", letra);
     }
     }
