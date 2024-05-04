@@ -63,37 +63,37 @@ Esta sección hace referencia a otras palabras clave que pueden estar presentes 
 
 * Alcance global: las variables globales son aquellas que se declaran fuera de cualquier función o bloque de código y están disponibles para todo el programa. tienen un alcance global y pueden ser accedidas desde cualquier parte del programa.
 
-        roca contador_global = 0; // variable global
+        roca contador_global = 0; $$ variable global
         movimiento incrementarcontadorglobal() {
         contador_global++;
         grunido("contador global incrementado a: ", contador_global);
         }
-        incrementarcontadorglobal(); // llamada a la función
+        incrementarcontadorglobal(); $$ llamada a la función
 
 
 * Alcance local: las variables locales son aquellas que se declaran dentro de una función o bloque de código específico y solo son accesibles dentro de ese ámbito en particular. tienen un alcance local y no pueden ser accedidas desde fuera de la función o bloque en el que se declararon.
 
          movimiento funcionlocal() {
-        roca contador_local = 0; // variable local
+        roca contador_local = 0; $$ variable local
         contador_local++;
         grunido("contador local incrementado a: ", contador_local);
         }
-         funcionlocal(); // llamada a la función
+         funcionlocal(); $$ llamada a la función
 
 
 * Alcance de bloque: como c o c++, las variables pueden tener un alcance de bloque, lo que significa que solo son accesibles dentro del bloque de código en el que se declararon. esto permite una mayor encapsulación y previene la contaminación del espacio de nombres.
 
       movimiento funcionbloque() {
        {
-        roca variable_bloque = 10; // variable de bloque
+        roca variable_bloque = 10; $$ variable de bloque
         grunido("variable de bloque dentro del primer bloque: ", variable_bloque);
        }
 
        {
-        roca variable_bloque = 20; // variable de bloque con el mismo nombre en otro bloque
+        roca variable_bloque = 20; $$ variable de bloque con el mismo nombre en otro bloque
         grunido("variable de bloque dentro del segundo bloque: ", variable_bloque);
        }
       }
 
-      funcionbloque(); // llamada a la función
+      funcionbloque(); $$ llamada a la función
 
