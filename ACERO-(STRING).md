@@ -14,10 +14,10 @@ Ejemplo:
 
          ditto EjemploAcero {
     movimiento principal() {
-        // Declaración e inicialización de una variable tipo Acero (String)
+        $$ Declaración e inicialización de una variable tipo Acero (String)
         acero mensaje = "¡Hola, mundo!";
         
-        // Imprimir el valor de la variable
+        $$ Imprimir el valor de la variable
         grunido("El valor de la variable 'mensaje' es: ", mensaje);
     }
      }
