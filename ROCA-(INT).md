@@ -10,10 +10,10 @@ Ejemplo:
 
      ditto EjemploRoca {
        movimiento principal() {
-        // Declaración e inicialización de una variable tipo Roca (Entero)
+        $$ Declaración e inicialización de una variable tipo Roca (Entero)
         roca numero = 10;
         
-        // Imprimir el valor de la variable
+        $$ Imprimir el valor de la variable
         grunido("El valor de la variable 'numero' es: ", numero);
          }
      }
