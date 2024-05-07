@@ -15,3 +15,29 @@ ejemplo:
 `  } `
 
 `  incrementarcontadorglobal(); $$ llamada a la función `
+
+
+# Operadores
+
+## Asignación (=,:= )
+* Asignación simple ´=´
+
+## Aritméticos (*, + ...)
+* Suma ´+´
+* Resta ´-´
+* Multiplicación ´*´
+* Division ´/´
+* Modulo ´%´ (da los residuos de una división)
+* Incremento ´+++´
+* Decremento ´---´
+* Potencia ‘^’
+
+## Igualdad y relacionales (AND, OR. ==, <,> ...)
+* Igualdad ´==´
+* Desigualdad ´=!´
+* mayor que ‘>’
+* menor que ‘<
+* mayor o igual ‘>=’’
+* menor o igual ‘<=’
+* AND (y) ‘&’, ‘&&’, ‘AND’  
+* OR (o) ‘|’, ‘||’, ‘OR’
