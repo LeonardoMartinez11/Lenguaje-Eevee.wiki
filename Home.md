@@ -3,6 +3,7 @@
 * Letras del alfabeto español (a-z, A-Z)    [a-zA-Z]
 * Números (0-9)   [-|+]?[0-9]
 * Algunos caracteres especiales como +, -, *, /, =, :, (, ), {, }, [, ],$ etc.
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/c41b35ae-c085-4004-8c0f-8f0a5a9f1c29" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/Simbologia)
 
 # PALABRAS CLAVE
 A continuación podremos visualizar una de las partes más importantes en un lenguaje de programación, las cuales son las palabras reservadas o clave de Eevee, las cuales cuenta con un significado específico y nos ayudan en la definición de la estructura, además que nos complementan las directrices para nuestros compilador, por lo que luego ejecutará correctamente el código.
