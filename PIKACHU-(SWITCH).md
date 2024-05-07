@@ -7,16 +7,20 @@ La desccipcion del funcionamiento seria:
 - Definimos los casos con PIKA y el numero de casos dentro del cual se indica el valor que sera tomado en cuenta para el caso y ejecuta la funcion MORDISCO y termina con un RAYO, para evitar la ejecucion de otro PIKA si no fuera necesario.
 - Al finalizar se termina con un RAYO, si el valor de la variable no estuviera definido dentro de los PIKA, para no generar un error en la ejecucion.
 
+
+* pika: es un equivalente a case
+* chu: es un equivalente a break
+* chispa: es un equivalente a default
 Ejemplo:
 
      Ditto EjemploSwitch {
     Movimiento principal() {
-        // Declaración de una variable
+        $$ Declaración de una variable
         Fuego equipo = 'r';
 
-        // Uso de la estructura de control Pikachu (switch)
+        $$ Uso de la estructura de control Pikachu (switch)
         fuego equipo = 'r'Pikachu (equipo) {
-            Pika 'r': 
+            Pika 'r':  
                 Grunido("El equipo es rojo");
                 chu;
             Pika 'b': 
