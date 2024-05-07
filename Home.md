@@ -3,6 +3,7 @@
 * Letras del alfabeto español (a-z, A-Z)    [a-zA-Z]
 * Números (0-9)   [-|+]?[0-9]
 * Algunos caracteres especiales como +, -, *, /, =, :, (, ), {, }, [, ],$ etc.
+
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/c41b35ae-c085-4004-8c0f-8f0a5a9f1c29" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/Simbologia)
 
 # PALABRAS CLAVE
