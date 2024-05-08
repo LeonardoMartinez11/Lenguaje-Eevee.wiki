@@ -39,8 +39,9 @@ En las estructuras de control, se utilizaron diferentes juegos de nombres de per
 Al igual que en las estructuras de control se han usado diferentes nombres de personajes de Pokémon para definir los ciclos:
 
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/2c206eaf-afb5-4422-a1e2-3e368875bfa3" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/KLINK-(WHILE))
-[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/dc54b9f3-dd9e-4b90-a8b2-814ddc4a0599" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/KLANG%E2%80%90KLINK-(DO%E2%80%90WHILE))
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/11ea4317-7606-4bba-9133-fd456ca89782" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/KLANG%E2%80%90KLINK-(DO%E2%80%90WHILE))
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/522d68e4-597f-445e-b31c-c0e7a89fc1b5" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ENTEI-(FOR))
+
 
 ## Modificadores de Acceso
 Los modificadores de acceso son palabras clave utilizadas en la programación para controlar la visibilidad y accesibilidad de variables, metodos y clases dentro de un programa. En este caso los modificadores de acceso se nombran basado en algunos tipos de pokeball´s conocidas:
