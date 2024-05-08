@@ -25,7 +25,7 @@ Para la mayoría de palabras reservadas que usaremos en nuestro lenguaje en cuan
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/be41fde3-c11e-4173-8783-2f631a160649" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/KAKUNA-(LONG))
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/76827671-a678-480e-86e0-62af225e814a" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/HADA(BYTE))
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/587ea379-026e-4bf6-ade9-7c0bbff43304" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/MINUN(SHORT))
-
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/7ee8c4f9-a6e2-47b6-a55e-c8c488a879c6" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ETER(CONST))
 
 
 ## Estructuras de control
