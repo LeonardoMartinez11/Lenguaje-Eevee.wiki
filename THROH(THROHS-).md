@@ -1,0 +1,1 @@
+THROH, es una palabra clave que se utiliza en la declaración de un método para indicar que el método puede lanzar una excepción de un tipo particular. Cuando un método utiliza throws, está indicando que el método podría producir un error de un tipo específico y que quien lo llame debe estar preparado para manejar esa excepción. 
