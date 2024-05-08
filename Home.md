@@ -72,7 +72,7 @@ Esta sección hace referencia a otras palabras clave que pueden estar presentes 
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/76292df1-992d-4c52-bc12-15971a77d91d" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ANTIDOTO-(TRUE))
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/b6b6f4c4-f8bc-49f2-bfea-983069e97c26" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/VENENO-(FALSE))
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/8d7c5538-3f10-4560-9368-729be969a10b" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/MAG%E2%80%90CARGO(TRY%E2%80%90CATH))
-
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/d48328da-b5ea-4765-bc3b-41bc567e3af2" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/SILVALLY(EXTENDS))
 
 
 
