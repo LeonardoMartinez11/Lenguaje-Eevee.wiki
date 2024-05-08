@@ -10,7 +10,7 @@
 Ejemplo:
 
      Ditto EjemploCombee {
-    // Definición de la enumeración Combee
+    $$ Definición de la enumeración Combee
     Combee DiaSemana {
         Enum Lunes,
         Enum Martes,
@@ -22,10 +22,10 @@ Ejemplo:
     }
     
          Movimiento principal() {
-        // Uso de la enumeración Combee
+        $$ Uso de la enumeración Combee
         DiaSemana diaActual = DiaSemana.Lunes;
         
-        // Imprimir el valor del día actual
+        $$ Imprimir el valor del día actual
         Gruñido("El día actual es: ", diaActual);
     }
         }
