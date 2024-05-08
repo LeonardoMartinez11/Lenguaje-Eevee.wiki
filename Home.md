@@ -23,8 +23,7 @@ Para la mayoría de palabras reservadas que usaremos en nuestro lenguaje en cuan
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/b46aab28-c033-4807-bbe2-212fbd202ea7" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/OBJETOS)
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/2ee4168b-bb3d-43f0-a757-a09e1b308b9d" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/DOUBLADE(DOUBLE))
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/be41fde3-c11e-4173-8783-2f631a160649" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/KAKUNA-(LONG))
-
-
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/76827671-a678-480e-86e0-62af225e814a" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/HADA(BYTE))
 
 
 ## Estructuras de control
