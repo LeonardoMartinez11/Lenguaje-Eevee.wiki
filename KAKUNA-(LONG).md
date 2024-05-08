@@ -3,7 +3,7 @@ La variable de tipo KAKUNA puede almacenar números enteros de 64 bits, teniendo
     ditto Ejemplokakuna {
     movimiento principal() {
     $$ Declaración e inicialización de una variable tipo kakuna(LONG)
-    kakuna numero = 10;
+    kakuna numero =  9223372036854775807;
     
     $$ Imprimir el valor de la variable
     grunido("El valor de la variable 'numero' es: ", numero);
