@@ -53,9 +53,16 @@ Los modificadores de acceso son palabras clave utilizadas en la programación pa
 
 ## Metodos y Parametros
 Son aquellos que aceptan entradas específicas, llamadas urgentes, cuando son invocados. Los parámetros permiten a los métodos recibir datos externos(como los tecleados por el usuario) que pueden ser utilizados dentro de ellos para realizar ciertas operaciones o calculos.
-
+### Metodos
+Entre ellos se pueden incluir los modificadores de acceso como public, protected y private.
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/94c39bf9-d401-4b9d-a656-c3f8bbeaca71" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/STARLY-(STATIC))
  
+### Parametros
+Estos pueden incluir:
+* Los tipos de datos primitivos: ROCA(INT), DOUBLADE(DOUBLE), FUEGO(CHAR), BICHO(BOOLEAN), etc.
+* Los objetos(ALAKAZAN): clases(ditto) definidas por el usuario.
+* ONIX(Arrays): ONIX(Array) de cualquier tipo de datos.
+
 
 ## Impresión de información
 Dentro de todo lenguaje de programación podemos encontrar ciertas palabras reservadas que cumplen la función de imprimir/mostrar textos, generalmente mostrados en consola. En este caso se han selecciona movimientos de ataque que puedan representarlos:
