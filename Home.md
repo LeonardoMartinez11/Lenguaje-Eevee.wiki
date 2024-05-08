@@ -130,10 +130,15 @@ Esta sección hace referencia a otras palabras clave que pueden estar presentes 
 Los bloques de código son un conjunto de instrucciones agrupadas y que se ejecutan de manera secuencial, condicional o iterativa segun la estructura del bloque.
 En el caso del lenguaje eevee se condira un bloque de codigo todo lo delimitado por los simbolos “{  }”, a continuacion un ejemplo de como seria un bloque de codigo de “hola mundo” en eevee.
 
-Ditto Programa {
-    Movimiento principal() {
-        Grunido("¡Hola, mundo desde Eevee!");
-        Contraataque;
-    }
-}
+       ditto Programa {
+
+       Movimiento principal() {
+
+           Grunido("¡Hola, mundo desde Eevee!");
+
+           Contraataque;
+
+         }
+
+       }
 
