@@ -12,10 +12,10 @@ Ejemplo:
 
      ditto EjemploBicho {
     movimiento principal() {
-        // Declaración e inicialización de una variable tipo Bicho (Boolean)
+        $$ Declaración e inicialización de una variable tipo Bicho (Boolean)
         bicho esCierto = Antídoto; // Verdadero
         
-        // Imprimir el valor de la variable
+        $$ Imprimir el valor de la variable
         grunido("El valor de la variable 'esCierto' es: ", esCierto);
     }
      }
