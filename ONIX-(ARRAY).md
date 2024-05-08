@@ -12,14 +12,14 @@ Ejemplo:
 
      ditto EjemploOnix {
     movimiento principal() {
-        // Declaración e inicialización de un array tipo Onix (Array)
+        $$ Declaración e inicialización de un array tipo Onix (Array)
         onix[] numeros = {1, 2, 3, 4, 5};
         
-        // Imprimir los elementos del array
+        $$ Imprimir los elementos del array
         grunido("Los elementos del array 'numeros' son: ");
         
-        // Utilizar el ciclo Entei (for) para iterar sobre el array
-        entei(roca i = 0; i < tamaño(numeros); i++) {
+        $$ Utilizar el ciclo Entei (for) para iterar sobre el array
+        entei(roca i = 0; i < tamaño(numeros); i+++) {
             grunido(numeros[i]);
         }
     }
