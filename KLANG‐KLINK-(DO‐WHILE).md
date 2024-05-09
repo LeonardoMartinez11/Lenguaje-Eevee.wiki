@@ -12,10 +12,10 @@ Ejemplo:
 
      ditto EjemploDoWhile {
     movimiento principal() {
-        // Declaración de una variable
+        $$ Declaración de una variable
         roca contador = 1;
 
-        // Uso de un bucle klang (do-while)
+        $$ Uso de un bucle klang (do-while)
         klang {
             grunido("Iteración número: ", contador);
             contador++;
