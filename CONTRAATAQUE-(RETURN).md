@@ -8,5 +8,5 @@ master ditto Ejemcontraataque {
 
         roca resultado = a + b;
 
-        contraataque resultado; // Devuelve la suma de a y b
+        contraataque resultado; $$ Devuelve la suma de a y b
 }
