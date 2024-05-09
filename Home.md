@@ -85,7 +85,7 @@ Esta sección hace referencia a otras palabras clave que pueden estar presentes 
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/0ea8ac29-db96-4f79-b2f6-6aa5115a386e" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/BICI(THIS))
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/96a992cf-6bf4-4de1-b033-fd1584ec71ea" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/ARCEUS(PACKAGE))
 [<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/1a5fad7c-124c-4013-8b0d-5ace201816a0" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/XATU(SUPER))
-
+[<img src="https://github.com/LeonardoMartinez11/Lenguaje-Eevee/assets/116599073/97c025f0-b36e-4428-9cf9-a4d8f3f90c7e" alt="" width="170">](https://github.com/LeonardoMartinez11/Lenguaje-Eevee/wiki/THROH(THROHS-))
 
 
 
