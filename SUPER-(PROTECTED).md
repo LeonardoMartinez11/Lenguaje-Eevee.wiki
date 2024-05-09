@@ -4,10 +4,10 @@ Los datos y funciones miembro son accesibles dentro de la clase y también en la
 Ejemplo:
 
      super ditto claseprotegida {
-    // Declaración de una variable protegida
+    $$ Declaración de una variable protegida
     super roca variableprotegida = 30;
 
-    // Declaración de un método protegido
+    $$ Declaración de un método protegido
     super movimiento metodoprotegido() {
         grunido("¡Este es un método protegido!");
     }
@@ -15,7 +15,7 @@ Ejemplo:
 
     ditto ejemploprotegido {
     movimiento principal() {
-        // Acceso a miembros protegidos desde otra clase del mismo paquete
+        $$ Acceso a miembros protegidos desde otra clase del mismo paquete
         claseprotegida objeto = ecl claseprotegida();
         grunido("El valor de la variable protegida es: ", objeto.variableprotegida);
         objeto.metodoprotegido();
