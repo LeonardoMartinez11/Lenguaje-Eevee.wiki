@@ -3,6 +3,6 @@ En el lenguaje Eevee el método Movimiento es un tipo de método que no devuelve
    Ejemplo:
  
      Movimiento calculadora(Roca a, Roca b){
-     //funciones
+     $$funciones
      }
 
