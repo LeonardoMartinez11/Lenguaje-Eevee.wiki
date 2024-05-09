@@ -11,10 +11,10 @@
 
      ditto alakzan {
     movimiento principal() {
-        // Creación de un objeto tipo Alakzan
+        $$ Creación de un objeto tipo Alakzan
         ditto objeto = ecl ditto();
         
-        // Llamada a un movimiento del objeto
+        $$ Llamada a un movimiento del objeto
         objeto.grunidoalakzan();
     }
     }
