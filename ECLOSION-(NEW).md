@@ -4,10 +4,10 @@ Ejemplo:
 
      ditto EjemploNew {
        movimiento principal() {
-        // Creación de una nueva instancia de la clase Ditto utilizando ecl (new)
+        $$ Creación de una nueva instancia de la clase Ditto utilizando ecl (new)
         ditto nuevoDitto = ecl Ditto();
 
-        // Llamada a un método del nuevo objeto
+        $$ Llamada a un método del nuevo objeto
         nuevoDitto.movimiento();
        }
      }
