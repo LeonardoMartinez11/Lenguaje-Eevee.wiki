@@ -3,17 +3,17 @@ En el lenguaje Eevee Ditto es utilizado para definir una nueva clase. Una clase 
 Ejemplo:  
 
      master ditto Pokemon {
-    // Variables de instancia
+    $$ Variables de instancia
     poke acero nombre;
     poke acero tipo;
 
-    // Constructor de la clase
+    $$ Constructor de la clase
     master Pokemon(acero nombre, acero tipo) {
         este.nombre = nombre;
         este.tipo = tipo;
     }
 
-    // Método para mostrar información del Pokémon
+    $$ Método para mostrar información del Pokémon
     master movimiento mostrarInformacion() {
         grunido("Nombre: " + nombre);
         grunido("Tipo: " + tipo);
