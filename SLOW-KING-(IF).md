@@ -18,11 +18,11 @@ Ejemplo :
 
      Ditto EjemploIf {
     Movimiento principal() {
-        // Declaración de variables
+        $$ Declaración de variables
         Roca x = 10;
         Roca y = 20;
 
-        // Uso de la estructura condicional Slow (if)
+        $$ Uso de la estructura condicional Slow (if)
         Slow (x < y) {
             Grunido("x es menor que y");
         } king {
