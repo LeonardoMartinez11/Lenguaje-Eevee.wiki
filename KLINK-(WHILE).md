@@ -11,10 +11,10 @@ Ejemplo:
 
      ditto EjemploWhile {
     movimiento principal() {
-        // Declaración de una variable
+        $$ Declaración de una variable
         roca contador = 1;
 
-        // Uso de un bucle klink (while)
+        $$ Uso de un bucle klink (while)
         klink (contador <= 5) { 
             grunido("El contador es: ", contador);
             contador++; 
