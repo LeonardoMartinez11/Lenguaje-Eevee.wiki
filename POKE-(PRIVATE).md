@@ -5,10 +5,10 @@ Los datos y funciones miembro son privados a la clase en la que se definen, lo q
 Ejemplo:
 
      poke ditto claseprivada {
-    // Declaración de una variable privada
+    $$ Declaración de una variable privada
     poke roca variableprivada = 20;
 
-    // Declaración de un método privado
+    $$ Declaración de un método privado
     poke movimiento metodoprivado() {
         grunido("¡Este es un método privado!");
     }
@@ -16,9 +16,9 @@ Ejemplo:
 
     ditto ejemploprivado {
     movimiento principal() {
-        // No se puede acceder a miembros privados desde otra clase
-        // claseprivada objeto = ecl claseprivada();
-        // grunido("El valor de la variable privada es: ", objeto.variableprivada);
-        // objeto.metodoprivado();
+        $$ No se puede acceder a miembros privados desde otra clase
+        $$ claseprivada objeto = ecl claseprivada();
+        $$ grunido("El valor de la variable privada es: ", objeto.variableprivada);
+        $$ objeto.metodoprivado();
     }
     }
