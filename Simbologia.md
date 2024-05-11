@@ -34,7 +34,7 @@ ejemplo:
 
 ## Igualdad y relacionales (AND, OR. ==, <,> ...)
 * Igualdad ´==´
-* Desigualdad ´=!´
+* Desigualdad ´!=´
 * mayor que ‘>’
 * menor que ‘<
 * mayor o igual ‘>=’’
