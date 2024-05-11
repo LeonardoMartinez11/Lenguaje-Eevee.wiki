@@ -41,3 +41,7 @@ ejemplo:
 * menor o igual ‘<=’
 * AND (y) ‘&’, ‘&&’, ‘AND’  
 * OR (o) ‘|’, ‘||’, ‘OR’
+
+## Otros simbolos
+* exclamacion: ¡!
+* Punto: .
