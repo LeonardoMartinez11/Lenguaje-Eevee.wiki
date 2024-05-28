@@ -19,7 +19,8 @@ Ejemplo:
         Fuego equipo = 'r';
 
         $$ Uso de la estructura de control Pikachu (switch)
-        fuego equipo = 'r'Pikachu (equipo) {
+        fuego equipo = 'r'
+        Pikachu (equipo) {
             Pika 'r':  
                 Grunido("El equipo es rojo");
                 chu;
